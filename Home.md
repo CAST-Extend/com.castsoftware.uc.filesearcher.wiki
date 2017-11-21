@@ -113,7 +113,7 @@ No extra quality rules are generated.
 
 ## 6.1 Limitations
 
-Operations only on CSS2 DB server.
+.NET application require an appropriate .NET Framework installed on the computer.
 
 ## 6.2 Possible Evolution
 
