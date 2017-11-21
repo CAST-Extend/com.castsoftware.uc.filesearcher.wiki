@@ -7,9 +7,9 @@ Give results as treeview or text for copy/paste reporting.
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.0.0
-- Date: 16/11/2017
-- Key Notes: First release
+- Version: 1.1.0
+- Date: 21/11/2017
+- Key Notes: Added editing capabilities
 
 ## 1.2 Use Cases
 
@@ -71,6 +71,18 @@ Search results will be displayed in two fashions:
 
 - Tree view: patterns found, grouped by file, with counting information. For each pattern, the position is given as “(L [line number], P [position in line])”
 - Text view, with the same grouping, useful for copy/paste
+
+**Editing files**
+Right-clicking on a node of the tree view, if it contains a full-path file name, a menu strip is opened with the options “Use internal editor” and “Use associated app” (“Cancel” to close the floating menu).
+ 
+Selecting “Use internal editor”, the file will be edited with the internal editor. Selecting “Use associated app”, the default Windows application associated with the file will be opened.
+**NOTE**: this choice will be stored as a future default, and this default will be used when double-clicking on the node.
+
+**Setting up the internal editor**
+The internal editor is defined in the Settings (Menu File\Settings…):
+ 
+In the “Default editor path” settings, put the full path of the editor, then click on “Save”
+
 
 ## 4.2 Documentation History
 
