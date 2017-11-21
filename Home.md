@@ -73,12 +73,14 @@ Search results will be displayed in two fashions:
 - Text view, with the same grouping, useful for copy/paste
 
 **Editing files**
+
 Right-clicking on a node of the tree view, if it contains a full-path file name, a menu strip is opened with the options “Use internal editor” and “Use associated app” (“Cancel” to close the floating menu).
  
 Selecting “Use internal editor”, the file will be edited with the internal editor. Selecting “Use associated app”, the default Windows application associated with the file will be opened.
 **NOTE**: this choice will be stored as a future default, and this default will be used when double-clicking on the node.
 
 **Setting up the internal editor**
+
 The internal editor is defined in the Settings (Menu File\Settings…):
  
 In the “Default editor path” settings, put the full path of the editor, then click on “Save”
