@@ -7,9 +7,9 @@ Give results as treeview or text for copy/paste reporting.
 
 The table below indicates the current version of the Extension and history of versions.
 
-- Version: 1.1.0
-- Date: 21/11/2017
-- Key Notes: Added editing capabilities
+- Version: 1.1.1
+- Date: 11/12/2017
+- Key Notes: Added disclaimer and GPL.
 
 ## 1.2 Use Cases
 
