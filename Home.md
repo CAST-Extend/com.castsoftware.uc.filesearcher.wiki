@@ -130,3 +130,6 @@ No extra quality rules are generated.
 
 Version 2.1 of "Extension - Template description page" is used for this document.
 
+# Disclaimer
+The extension is delivered as-is.
+extension is published under GNU LGPL v3 open source license.
